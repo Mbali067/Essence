@@ -6,7 +6,7 @@
 <div class="container py-5">
 @if(session('error'))<div class="alert alert-danger">{{ session('error') }}</div>@endif
 @if($errors->any())<div class="alert alert-danger"><ul class="mb-0">@foreach($errors->all() as $error)<li>{{ $error }}</li>@endforeach</ul></div>@endif
-<h2 class="text-center mb-4">💳 Checkout</h2>
+<h2 class="text-center mb-4"> Checkout</h2>
 <form class="card p-4 mb-4" method="POST" action="{{ route('checkout.store') }}">@csrf
 <h4>Shopping Information</h4>
 <div class="row"><div class="col-md-6"><input type="text" name="full_name" class="form-control mb-2" placeholder="Full Name" value="{{ old('full_name', auth()->user()->name) }}" required></div><div class="col-md-6"><input type="text" name="phone" class="form-control mb-2" placeholder="Phone Number" value="{{ old('phone') }}" required></div></div>
